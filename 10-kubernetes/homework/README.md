@@ -27,4 +27,3 @@ I also think kubernetes is a great system. We build the docker image locally, th
 
 Plus i think testing everything locally first is a great move, with docker, docker-compose and kind, to make sure it all works before we deploy it somewhere else.
 
-**Learning in public:** POST LINK HERE
